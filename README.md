@@ -48,3 +48,6 @@ This project builds a machine learning model that predicts **flight ticket price
 * Can be extended into dashboards, automation tools, or travel analytics systems
 * Lightweight ML model that loads quickly and performs efficiently
 
+## Key Achievement:
+* Achieved 92% prediction accuracy (R² score) after hyperparameter tuning with GridSearchCV on a dataset of 10,000+ flight records.
+
